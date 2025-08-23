@@ -1,0 +1,101 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image img{
+    height: 25vh;
+    width: 25vh;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding-bottom: 10px;
+}
+
+.container {
+    display: inline-block;
+    padding: 3rem;
+    margin: 2rem 2rem;
+    background: rgba(93,64,55,1);
+    border-radius: 10%;
+    min-width: 50vh;
+    min-height: 50vh;
+}
+
+.heading {
+    position: relative;
+    background-color: rgba(255,245,225,0.85);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 14px 16px;
+}
+
+h1 {
+    color: rgba(93,64,55,1);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 7.5px;
+    border: 1px solid rgba(255,245,225,0.85);
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+th, td {
+  padding: 0.5rem;
+  text-align: center;
+}
+
+caption {
+    background-color: rgba(93,64,55,1);
+    padding: 14px 16px;
+    color: rgba(255,245,225,1);
+}
+
+tbody tr:nth-child(even) {
+  background-color: rgba(255,245,225,0.1);
+  color: rgba(255,245,225,1);
+}
+
+tbody tr:nth-child(odd) {
+  background-color: rgba(93,64,55,0.85);
+  color: rgba(255,245,225,1);
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    background-color: rgba(255,245,225,1);
+}
+
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .container {
+        border-radius: 0;
+        padding: 1rem;
+    }
+
+    .heading {
+        background: #333;
+        color: white;
+    }
+
+    a::after{
+        content: " )" attr(hreft) ")";
+    }
+}
